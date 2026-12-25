@@ -4,6 +4,12 @@ A shared-household meal and market-expense tracker for transparent monthly settl
 
 **[Open live demo](https://mek-khondakar.github.io/bachelor-mess-manager/)** · [GitHub profile](https://github.com/mek-khondakar)
 
+## Desktop preview
+
+![Desktop preview of Messmate — Bachelor Mess Manager](docs/desktop-preview.jpg)
+
+Captured from the live GitHub Pages deployment in a 1348 × 926 desktop browser.
+
 ## Features
 
 - Month selector and member management
